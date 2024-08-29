@@ -1,0 +1,1 @@
+Welcome to the IIPHYS342-Data-Analysis-For-Scientists wiki! In this wiki I will be documenting my code for my IIPHYS342 coursework at Keene State. All the code for this class is in python. I am using the Anaconda Wrapper around Spyder as my Python Interpreter. 
