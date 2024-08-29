@@ -23,4 +23,7 @@ The `edgecolors="none"` is necessary to remove the marker outlines. For some mar
 
 https://www.geeksforgeeks.org/linestyles-in-matplotlib-python/
 
+#--------------------------------------------- Line Sizes: 
+
+https://www.geeksforgeeks.org/how-to-adjust-marker-size-in-matplotlib/
 
