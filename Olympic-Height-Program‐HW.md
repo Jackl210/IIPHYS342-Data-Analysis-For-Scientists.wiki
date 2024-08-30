@@ -27,3 +27,12 @@ https://www.geeksforgeeks.org/linestyles-in-matplotlib-python/
 
 https://www.geeksforgeeks.org/how-to-adjust-marker-size-in-matplotlib/
 
+#--------------------------------------------- Multi-Plots: 
+
+https://matplotlib.org/stable/gallery/subplots_axes_and_figures/subplots_demo.html
+
+#--------------------------------------------- Multi-Plot Deliverable 1: 
+
+![jumper](https://github.com/user-attachments/assets/efd44836-d9c5-4a6a-8bd8-17102dc83e09)
+
+
