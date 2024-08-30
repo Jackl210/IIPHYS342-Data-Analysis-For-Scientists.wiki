@@ -1,4 +1,4 @@
-#--------------------------------------------- Code Deliverable: 
+#--------------------------------------------- Code Deliverable 1: 
 
 ![olympic-graph-deliv](https://github.com/user-attachments/assets/1548ae30-4a43-4f65-9efc-1498c5c326a2)
 
@@ -34,5 +34,13 @@ https://matplotlib.org/stable/gallery/subplots_axes_and_figures/subplots_demo.ht
 #--------------------------------------------- Multi-Plot Deliverable 1: 
 
 ![jumper](https://github.com/user-attachments/assets/efd44836-d9c5-4a6a-8bd8-17102dc83e09)
+
+#--------------------------------------------- Code Deliverable 2: 
+
+
+
+#--------------------------------------------- Graph Deliverable 2: 
+
+
 
 
