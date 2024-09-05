@@ -1,5 +1,9 @@
 #--------------------------------------------- Code Deliverable 1:
 
+See file uploads:
+
+`Interest-Rates-w2.py`
+
 ![interest-rates-hw-w2-right](https://github.com/user-attachments/assets/6a8718bc-322a-462f-aeaa-6baac25eee4b)
 
 
